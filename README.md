@@ -1,0 +1,2 @@
+# masodik-repo
+Git gyakorlás
